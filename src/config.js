@@ -37,8 +37,25 @@ export const config = {
   lighting: {
     moonIntensity: 0.35,
     moonElevationDeg: 18,
-    moonAzimuthDeg: 20, // left of camera forward
+    moonAzimuthDeg: 20, // left of camera forward (-z)
     ambientIntensity: 0.05,
+    moonBrightness: 1.0, // GUI multiplier on moon disc, halo and light
+  },
+
+  sky: {
+    domeRadius: 800, // m, follows the camera
+    starRadius: 700, // m
+    starCount: 4000,
+    starMilkyFraction: 0.3, // share of stars clustered along the Milky Way
+    starBrightness: 1.0,
+    twinkle: 0.55, // 0..1
+    moonAngularRadiusDeg: 0.78, // ~3x the real 0.26 deg
+    moonDisc: 1.3, // disc brightness (linear, >1 blooms later)
+    halo: 1.0,
+    milkyStrength: 0.08,
+    milkyWidth: 0.11,
+    milkyColor: '#9fb2ff',
+    milkyNormal: [0.75, 0.35, 0.55], // normalised in code
   },
 
   fog: {

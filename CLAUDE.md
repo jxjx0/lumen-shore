@@ -19,6 +19,7 @@ Interactive bioluminescent night beach in Three.js. Full spec: `SCENE_BRIEF.md`.
 ## File layout
 ```
 src/main.js              boot, renderer, loop, debug hooks
+src/cameraRig.js         OrbitControls + idle auto-drift
 src/scene/ocean.js       ocean mesh + uniforms + ripple buffer
 src/scene/beach.js       sand terrain
 src/scene/sky.js         sky dome, stars, moon
@@ -38,6 +39,8 @@ tools/shot.mjs           Playwright screenshot loop
 - `window.__debugMarker(x, y, z)`: red sphere r=0.2
 - `window.__ripple(x, z)`: trigger a ripple as if the pointer touched there
 - `window.__splash(x, z)`
+- `window.__renderInfo()`: renderer.info.render
+- `window.__cameraState()`: `{ position, target }` (read-only)
 - URL `?capture&t=12.5` → freeze time at t seconds, disable damping/auto-drift, hide GUI
 
 ## Verification loop (MANDATORY)
