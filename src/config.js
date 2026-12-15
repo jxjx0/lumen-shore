@@ -11,7 +11,7 @@ export const config = {
     damping: 0.05,
     minDistance: 4,
     maxDistance: 40,
-    maxPolarAngleDeg: 85,
+    maxPolarAngleDeg: 86,
     idleDriftDelay: 8, // s
     idleDriftAmplitudeDeg: 6,
     idleDriftPeriod: 40, // s

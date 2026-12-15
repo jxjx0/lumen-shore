@@ -28,7 +28,7 @@ Calm, hushed, magical. Mostly darkness; light comes from the water itself. The g
 ## Camera
 - PerspectiveCamera, FOV 50, near 0.1, far 1000.
 - Start: position (0, 3.2, 14), target (0, 0.5, -20). Hero composition: horizon on the upper third, shoreline crossing lower third.
-- OrbitControls: damping 0.05, minDistance 4, maxDistance 40, maxPolarAngle 85° (never below the water), pan disabled.
+- OrbitControls: damping 0.05, minDistance 4, maxDistance 40, maxPolarAngle 86° (never below the water; 85° would clamp the start view), pan disabled.
 - After 8 s idle: very slow auto drift (±6° azimuth sway over 40 s). Stops instantly on input.
 
 ## Lighting & rendering
