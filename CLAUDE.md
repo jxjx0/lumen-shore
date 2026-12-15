@@ -53,3 +53,8 @@ Never claim a visual result you haven't looked at.
 - Small modules, each exporting `create(scene, opts)` returning `{ update(time, dt), dispose(), uniforms }`.
 - Comment every shader uniform with its unit and range.
 - Tunable numbers live in `src/config.js`, wired into lil-gui.
+
+## Git
+- Commit at the end of each stage, only after the screenshot check passes. Message: `Stage N: ...`.
+- Never commit `shots/` (it is gitignored; keep it that way).
+- Don't push unless the user asks.
